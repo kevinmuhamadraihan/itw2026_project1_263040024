@@ -19,8 +19,13 @@ body {
   padding: 15px 50px;
   border-bottom: 2px solid aqua;
   overflow: auto;
-  position: sticky;
+  position: fixed;
+  width: inherit;
+  height: 65px;
+  right: 0;
+  left: 0;
   top: 0;
+  z-index: 1;
 }
 
 .navbar .nav-logo {
@@ -74,6 +79,7 @@ main {
 }
 
 .home h1 {
+  margin-top: 85px;
   margin-bottom: 15px;
   font-size: 32px;
   background: linear-gradient(to right, #3b82f6, #4c00ff);
