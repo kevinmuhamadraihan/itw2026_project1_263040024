@@ -8,3 +8,6 @@
 ## Deskripsi
 
 Website portfolio pribadi yang memperkenalkan siapa saya dan karya-karya yang pernah saya buat. Dibuat sebagai tugas besar mata kuliah Internet dan Teknologi Web hanya dengan HTML dan CSS, tanpa JavaScript. Berisi section Hero, About, Skills, Projects, dan Contact.
+
+
+## AI Log
