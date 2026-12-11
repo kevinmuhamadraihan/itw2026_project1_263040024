@@ -14,10 +14,6 @@ body {
   min-height: 100vh;
 }
 
-.test {
-  position: fixed;
-}
-
 .navbar {
   background-color: black;
   padding: 15px 50px;
@@ -77,10 +73,10 @@ main {
   margin: 40px auto;
 }
 
-main .home h1 {
+.home h1 {
   margin-bottom: 15px;
   font-size: 32px;
-  background: linear-gradient(to right, #3b82f6, #ffffff);
+  background: linear-gradient(to right, #3b82f6, #4c00ff);
   background-clip: text;
   color: transparent;
 }
