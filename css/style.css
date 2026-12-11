@@ -72,10 +72,35 @@ body {
   width: 100%;
 }
 
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+main .home h1 {
+  margin: 80px 0 0 0;
+  font-size: 32px;
+  background: linear-gradient(to right, #ffffff, #00bbff, red 50%);
+  background-clip: text;
+  color: transparent;
+}
+
+main .home .swap {
+  float: right;
+  width: 600px;
+  height: 600px;
+  margin: 20px -220px 0 0;
+  border: 3px solid aqua;
+  border-radius: 12%;
+  background: linear-gradient(to bottom, white, black 80%);
+}
+
 .swap {
   position: relative;
   width: 100%;
   max-width: 400px;
+  max-height: 500px;
   aspect-ratio: 4 / 5;
   margin: 0 auto;
   isolation: isolate;
@@ -110,17 +135,6 @@ body {
   transition: opacity 0.5s ease 0s;
 }
 
-main {
-  width: 90%;
-  max-width: 1000px;
-  margin: 40px auto;
-}
-
-.home h1 {
-  margin-top: 85px;
-  margin-bottom: 15px;
-  font-size: 32px;
-  background: linear-gradient(to right, #3b82f6, #4c00ff);
-  background-clip: text;
-  color: transparent;
+.about {
+  margin-top: 500px;
 }
