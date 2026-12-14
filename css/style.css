@@ -1,46 +1,51 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 * {
-  margin: 0px;
-  padding: 0px;
   box-sizing: border-box;
+  padding: 0;
+  margin: 0;
 }
 
 body {
-  font-family: Inter, arial, sans-serif;
   background: linear-gradient(135deg, rgb(35, 35, 35), black);
-  color: aqua;
-  line-height: 1.6;
+  font-family: Inter, arial, sans-serif;
   min-height: 100vh;
+  line-height: 1.6;
+  color: aqua;
+}
+
+header {
+  position: sticky;
+  z-index: 1;
+  top: 0;
 }
 
 .navbar {
+  border-bottom: 2px solid aqua;
+  justify-content: space-between;
   background-color: black;
   padding: 15px 50px;
-  border-bottom: 2px solid aqua;
   overflow: auto;
-  position: fixed;
   width: inherit;
+  display: flex;
   height: 65px;
   right: 0;
   left: 0;
-  top: 0;
-  z-index: 1;
 }
 
 .navbar .nav-logo {
-  float: left;
   color: rgb(0, 166, 255);
-  font-size: 24px;
   text-decoration: none;
   letter-spacing: 1px;
   font-weight: bold;
+  font-size: 24px;
+  float: left;
 }
 
 .navbar .nav-menu {
-  float: right;
   list-style: none;
   margin-top: 5px;
+  float: right;
 }
 
 .navbar .nav-menu li {
@@ -49,23 +54,23 @@ body {
 }
 
 .navbar .nav-menu li a {
-  color: #fff;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: bold;
   text-transform: uppercase;
+  text-decoration: none;
   position: relative;
+  font-weight: bold;
+  font-size: 14px;
+  color: #fff;
 }
 
 .navbar .nav-menu li a::after {
-  content: '';
-  position: absolute;
-  width: 0;
-  height: 2px;
-  left: 0;
-  bottom: -4px;
   background-color: rgb(0, 166, 255);
   transition: width 0.2s;
+  position: absolute;
+  bottom: -4px;
+  content: '';
+  height: 2px;
+  width: 0;
+  left: 0;
 }
 
 .navbar .nav-menu li a:hover::after {
@@ -73,46 +78,45 @@ body {
 }
 
 main {
-  width: 90%;
-  max-width: 1000px;
   margin: 40px auto;
+  max-width: 1000px;
+  width: 90%;
 }
 
 main .home h1 {
-  margin: 80px 0 0 0;
-  font-size: 32px;
   background: linear-gradient(to right, #ffffff, #00bbff, red 50%);
   background-clip: text;
   color: transparent;
+  font-size: 32px;
 }
 
 main .home .swap {
+  background: linear-gradient(to bottom, white, black 80%);
+  border: 3px solid aqua;
+  margin: 20px -220px 0 0;
+  border-radius: 12%;
+  height: 600px;
   float: right;
   width: 600px;
-  height: 600px;
-  margin: 20px -220px 0 0;
-  border: 3px solid aqua;
-  border-radius: 12%;
-  background: linear-gradient(to bottom, white, black 80%);
 }
 
 .swap {
-  position: relative;
-  width: 100%;
-  max-width: 400px;
-  max-height: 500px;
   aspect-ratio: 4 / 5;
-  margin: 0 auto;
+  position: relative;
   isolation: isolate;
+  max-height: 500px;
+  max-width: 400px;
+  margin: 0 auto;
+  width: 100%;
 }
 
 .swap img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
   transition: opacity 0.5s ease 0.5s;
+  object-fit: contain;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  inset: 0;
 }
 
 .img-a {
@@ -125,14 +129,14 @@ main .home .swap {
 
 .swap:hover .img-a,
 .swap:focus-within .img-a {
-  opacity: 0;
   transition: opacity 0.5s ease 0s;
+  opacity: 0;
 }
 
 .swap:hover .img-b,
 .swap:focus-within .img-b {
-  opacity: 1;
   transition: opacity 0.5s ease 0s;
+  opacity: 1;
 }
 
 .about {
