@@ -94,12 +94,13 @@ main .home .swap {
   background: linear-gradient(to bottom, white, black 80%);
   border: 3px solid aqua;
   margin: 20px -220px 0 0;
-  border-radius: 12%;
-  height: 600px;
+  border-radius: 50%;
+  object-fit: cover;
+  aspect-ratio: 1;
   float: right;
-  width: 600px;
 }
 
+/* FOTO PROFIL */
 .swap {
   aspect-ratio: 4 / 5;
   position: relative;
@@ -113,6 +114,7 @@ main .home .swap {
 .swap img {
   transition: opacity 0.5s ease 0.5s;
   object-fit: contain;
+  border-radius: 50%;
   position: absolute;
   height: 100%;
   width: 100%;
