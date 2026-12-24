@@ -335,7 +335,6 @@ main p {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  max-width: 500px;
 }
 
 .contact input,
@@ -343,6 +342,18 @@ main p {
   padding: 10px;
   font: inherit;
   border-radius: 16px;
+  background: #1e293b;
+  color: white;
+  border: 1px solid #334155;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  outline: 2px solid var(--warna-aksen);
+}
+
+.contact-intro {
+  margin-bottom: 16px;
 }
 
 .contact button {
@@ -364,11 +375,16 @@ main p {
   list-style: none;
   margin-top: 20px;
   display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
+  flex-direction: column;
+  gap: 16px;
 }
 
 .contact-links a {
+  display: block;
+  padding: 14px 20px;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  text-decoration: none;
   color: var(--warna-aksen);
   transition: opacity 0.2s;
 }
@@ -379,7 +395,9 @@ main p {
 
 footer {
   text-align: center;
-  padding: 20px;
+  padding: 24px 20px;
+  background-color: black;
+  border-top: 2px solid var(--warna-aksen);
 }
 
 @media (max-width: 767px) {
@@ -410,24 +428,12 @@ footer {
     column-gap: 60px;
   }
 
-  #contact h2 {
+  #contact h2,
+  .contact-intro {
     grid-column: 1 / 3;
   }
 
-  .contact form {
-    max-width: none;
-  }
-
   .contact-links {
-    flex-direction: column;
     margin-top: 38px;
-  }
-
-  .contact-links a {
-    display: block;
-    padding: 14px 20px;
-    border: 1px solid #334155;
-    border-radius: 16px;
-    text-decoration: none;
   }
 }
