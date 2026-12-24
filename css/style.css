@@ -6,6 +6,10 @@
   --font-utama: Inter, Arial, sans-serif;
 }
 
+html {
+  scroll-padding-top: 110px;
+}
+
 * {
   box-sizing: border-box;
   padding: 0;
@@ -201,4 +205,44 @@ main .home .swap {
 .project-info p {
   font-size: 11px;
   color: #94a3b8;
+}
+
+.menu-toggle {
+  position: absolute;
+  opacity: 0;
+}
+
+.menu-icon {
+  display: none;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+@media (max-width: 899px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .navbar .nav-menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin-top: 0;
+    background: black;
+  }
+
+  .navbar .nav-menu li {
+    display: block;
+    margin-left: 0;
+    padding: 12px 50px;
+  }
+
+  .menu-toggle:checked~.nav-menu {
+    max-height: 300px;
+  }
 }
