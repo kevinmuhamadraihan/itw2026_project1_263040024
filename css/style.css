@@ -191,7 +191,9 @@ main section {
   filter: grayscale(100%);
 }
 
-.project-img img {
+.project-img img,
+.project-img video {
+  display: block;
   width: 100%;
   height: 220px;
   object-fit: cover;
