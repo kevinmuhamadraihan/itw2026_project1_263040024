@@ -17,7 +17,11 @@ html {
 }
 
 body {
-  background: linear-gradient(135deg, rgb(35, 35, 35), black);
+  background-color: #0b0f14;
+  background-image:
+    radial-gradient(circle at 85% 10%, rgb(0 166 255 / 0.22), transparent 40%),
+    radial-gradient(circle at 10% 80%, rgb(0 255 255 / 0.12), transparent 40%);
+  background-attachment: fixed;
   font-family: var(--font-utama);
   min-height: 100vh;
   line-height: 1.6;
