@@ -31,10 +31,10 @@ header {
   justify-content: space-between;
   background-color: black;
   padding: 15px 50px;
-  overflow: auto;
-  width: inherit;
   display: flex;
-  height: 65px;
+  min-height: 65px;
+  align-items: center;
+  position: relative;
 }
 
 .navbar .nav-logo {
