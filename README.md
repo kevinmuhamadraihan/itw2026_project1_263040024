@@ -11,3 +11,7 @@ Website portfolio pribadi yang memperkenalkan siapa saya dan karya-karya yang pe
 
 
 ## AI Log
+Tanggal	   | Tool   | Untuk apa                               | Yang saya ambil
+2026-12-08 | Claude | Style, README                           | Konsep
+2026-12-10 | Claude | Review struktur dan ejaan               | Saran perbaikan struktur dan ejaan
+2026-12-24 | Claude | Pengecekan website terhadap spesifikasi | Daftar perbaikan

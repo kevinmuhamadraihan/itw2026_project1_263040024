@@ -159,6 +159,19 @@ main section {
   opacity: 1;
 }
 
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+}
+
+.skill-list li {
+  padding: 8px 18px;
+  border: 1px solid var(--warna-aksen);
+  border-radius: 20px;
+}
+
 .container-box {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -211,6 +224,16 @@ main section {
 .project-info p {
   font-size: 14px;
   color: #94a3b8;
+}
+
+.project-info a {
+  color: var(--warna-aksen);
+  font-size: 14px;
+  transition: opacity 0.2s;
+}
+
+.project-info a:hover {
+  opacity: 0.7;
 }
 
 .menu-toggle {
