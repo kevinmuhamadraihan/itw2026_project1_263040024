@@ -34,7 +34,7 @@ header {
   border-bottom: 2px solid var(--warna-aksen);
   justify-content: space-between;
   background-color: black;
-  padding: 15px 50px;
+  padding: 15px max(5%, calc((100% - 1200px) / 2));
   display: flex;
   min-height: 65px;
   align-items: center;
@@ -89,33 +89,53 @@ header {
 
 main {
   margin: 40px auto;
-  max-width: 1000px;
+  max-width: 1200px;
   width: 90%;
 }
 
 main .home h1 {
-  background: linear-gradient(to right, #ffffff, #00bbff, red 50%);
+  background: linear-gradient(to right, #ffffff, #00bbff, red);
   background-clip: text;
   color: transparent;
-  font-size: 32px;
+  font-size: clamp(28px, 4vw, 52px);
+  line-height: 1.2;
+  margin-bottom: 12px;
 }
 
 main .home .swap {
   background: linear-gradient(to bottom, white, black 80%);
   border: 3px solid var(--warna-aksen);
-  margin: 20px 0 20px 40px;
   border-radius: 50%;
   object-fit: cover;
   aspect-ratio: 1;
-  float: right;
+  margin: 0 auto;
 }
 
 main section {
   margin-bottom: 60px;
 }
 
+main h2 {
+  margin-bottom: 16px;
+}
+
+main p {
+  color: #e2e8f0;
+}
+
 .home {
-  display: flow-root;
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  column-gap: 40px;
+}
+
+.home .swap {
+  grid-column: 2;
+  grid-row: 1 / 3;
+}
+
+.home h1 {
+  align-self: end;
 }
 
 /* PROFILE PHOTO. */
@@ -253,6 +273,14 @@ main section {
     display: block;
   }
 
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .navbar .nav-logo {
+    font-size: 18px;
+  }
+
   .navbar .nav-menu {
     max-height: 0;
     overflow: hidden;
@@ -268,7 +296,7 @@ main section {
   .navbar .nav-menu li {
     display: block;
     margin-left: 0;
-    padding: 12px 50px;
+    padding: 12px 20px;
   }
 
   .menu-toggle:checked~.nav-menu {
@@ -331,6 +359,9 @@ main section {
 .contact-links {
   list-style: none;
   margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
 }
 
 .contact-links a {
@@ -340,4 +371,54 @@ main section {
 footer {
   text-align: center;
   padding: 20px;
+}
+
+@media (max-width: 767px) {
+  .home {
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+  }
+
+  .home .swap {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+
+@media (min-width: 900px) {
+  .home {
+    align-content: center;
+    min-height: min(100vh - 170px, 640px);
+  }
+
+  .home p {
+    font-size: 18px;
+  }
+
+  #contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 60px;
+  }
+
+  #contact h2 {
+    grid-column: 1 / 3;
+  }
+
+  .contact form {
+    max-width: none;
+  }
+
+  .contact-links {
+    flex-direction: column;
+    margin-top: 38px;
+  }
+
+  .contact-links a {
+    display: block;
+    padding: 14px 20px;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    text-decoration: none;
+  }
 }
