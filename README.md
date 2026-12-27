@@ -11,19 +11,17 @@ Website portfolio pribadi yang memperkenalkan siapa saya dan karya-karya yang pe
 
 ## Desain
 
-## Desain
-
 - Palet warna : latar gelap #0b0f14 dengan cahaya biru dan aqua, aksen aqua, dan biru rgb(0, 166, 255). Alasan: latar gelap memberi kesan modern dan dekat dengan dunia coding dan editing, sekaligus membuat foto dan karya saya lebih menonjol. Aqua dipakai untuk judul, link, dan garis supaya bagian penting mudah dikenali. Paragraf memakai putih keabu-abuan supaya nyaman dibaca.
 - Font : Inter. Alasan: bentuk hurufnya sederhana dan mudah dibaca di layar, baik di HP maupun laptop, dan tersedia gratis di Google Fonts.
 
 ## Kredit aset
 
 - Foto diri : foto pribadi, difoto oleh teman
-- Efek hover foto : editan sendiri, materi karakter Spider-Man (Marvel) dari Claude
-- Logo KMR : gambar logo dibuat dengan Alight Motion, animasi dan -musiknya dibuat dengan After Effect
-- Video promo KRAFT : website KRAFT buatan saya, video, dan animasi, dibuat dengan After Effect
+- Efek hover foto : editan sendiri, materi karakter Spider-Man (Marvel) dari ChatGPT
+- Logo KMR : gambar logo dibuat dengan Alight Motion, animasi dan musiknya dibuat dengan Claude
+- Video promo KRAFT : website buatan saya, video, animasi, dan musik dibuat dengan Claude
 - Gambar sampul KRAFT : tangkapan layar website KRAFT, foto model dari Unsplash (https://images.unsplash.com/photo-1483985988355-763728e1935b)
-- Video edukasi sampah : direkam oleh teman, diedit oleh saya, stok gambar dan efek dari Imgflip dan MYinstanst, sound effect di cuplikan dibuat dengan MYinstants
+- Video edukasi sampah : direkam oleh teman, diedit oleh saya,sound effect dan sensor wajah di cuplikan dibuat dengan Claude
 - Font Inter : Google Fonts (https://fonts.google.com/specimen/Inter)
 - Favicon : huruf K dalam SVG, struktur dari contoh Claude
 
